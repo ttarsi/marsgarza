@@ -13,7 +13,7 @@ export default function Home() {
           <div className="prose">
             <p>Founder and investor based in NYC.</p>
             <p>I co-founded <a href="https://www.alcove.io">Alcove</a>, where we&apos;re building market infrastructure for the global energy transition. Before that I was at XYZ Venture Capital as an investor, going from Analyst to Entrepreneur in Residence.</p>
-            <p>I studied Economics with Honors at Harvard, with a secondary in the History of Art and Architecture, and led the College Impact Investing Group. Outside of work I spend my time with art history, Martin Buber, and Tokio, my Bengal cat.</p>
+            <p>I studied Economics with Honors at Harvard, with a secondary in the History of Art and Architecture, and led the College Impact Investing Group. Outside of work I spend my time with art history, Martin Buber, and Tokio, my snow Bengal cat.</p>
           </div>
         </section>
       </div>
