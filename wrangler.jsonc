@@ -1,0 +1,11 @@
+// Deployed as a Cloudflare Worker that only serves static files: `pnpm build`
+// writes the site to out/ (see next.config.ts), and there is no server code.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "marsgarza",
+  "compatibility_date": "2026-11-27",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
