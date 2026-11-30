@@ -1,0 +1,60 @@
+:root{
+  --ink:#ECE5D6; --case:#F5F0E6; --line:#DACFB9;
+  --brass:#BF5E3A; --patina:#997554; --paper:#33302A; --dim:#8A8072;
+  --on:#FBF7EE;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+  --cond:'Barlow Condensed',Oswald,'Arial Narrow',sans-serif;
+  --body:Inter,system-ui,-apple-system,sans-serif;
+  --serif:'Cormorant',Georgia,serif;
+}
+
+*{box-sizing:border-box}
+
+html,body{margin:0;background:var(--ink);color:var(--paper)}
+body{font-family:var(--body);-webkit-font-smoothing:antialiased;
+  padding:max(28px,env(safe-area-inset-top)) 20px calc(48px + env(safe-area-inset-bottom));}
+
+.wrap{max-width:880px;margin:0 auto}
+/* The header spans the full width; the prose stays a readable column. */
+.column{max-width:640px;margin:0 auto}
+
+.mono{font-family:var(--mono)}
+.dim{color:var(--dim)}
+
+/* ---------- header ---------- */
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:26px}
+.head-left{display:flex;align-items:baseline;gap:16px;min-width:0}
+.head-right{display:flex;align-items:center;gap:12px}
+
+.title{font-family:var(--cond);font-weight:600;font-size:30px;letter-spacing:.14em;
+  text-transform:uppercase;margin:0;color:var(--paper)}
+a.title-link{text-decoration:none}
+
+.date{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+/* Header gets tight on phones — the date is the first thing to go. */
+@media (max-width:560px){.date{display:none}}
+
+/* ---------- nav ---------- */
+.nav{display:inline-flex;gap:14px;flex:none;flex-wrap:wrap}
+.nav a{background:none;border-bottom:2px solid transparent;color:var(--dim);text-decoration:none;
+  font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.13em;text-transform:uppercase;
+  padding:1px 0 3px}
+.nav a:hover{color:var(--paper)}
+.nav a.active{color:var(--brass);border-bottom-color:var(--brass)}
+
+/* ---------- sections ---------- */
+.block{margin-top:30px}
+.block:first-child{margin-top:0}
+.block-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.block-name{font-family:var(--cond);font-size:15px;font-weight:600;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--patina);white-space:nowrap}
+.rule{flex:1;height:1px;background:var(--line)}
+
+.prose{font-family:var(--serif);font-size:18px}
+.prose p{font-size:1em;line-height:1.5;margin:0 0 12px;color:var(--paper)}
+.prose p:last-child{margin-bottom:0}
+.prose a{color:var(--brass);text-decoration:underline;text-underline-offset:3px}
+.prose a:hover{color:var(--patina)}
+
+a:focus-visible,button:focus-visible{outline:2px solid var(--patina);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
