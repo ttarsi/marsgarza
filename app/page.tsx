@@ -1,9 +1,5 @@
 import Header from './components/Header';
 
-// The header prints the current month, which is evaluated at render time — without
-// this the build-time value would be frozen into the static HTML until the next deploy.
-export const revalidate = 3600;
-
 export default function Home() {
   return (
     <main className="wrap">
